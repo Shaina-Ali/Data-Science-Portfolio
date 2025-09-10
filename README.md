@@ -2,7 +2,7 @@ Here you will find a selection of projects in data analysis and machine learning
 
 VISUALISATION PROJECTS :
 - AirBnb : Description of listings in Paris' neighbourhoods (average price, number of new hosts, types of listings)
-  airbnb.ipynb
+  https://github.com/Shaina-Ali/Visualization_projects/blob/40feb9468eb99de0b0c636ec8ea70e4c3eaabe52/airbnb.ipynb
 - CO₂ emission : Leveraging CO₂ emission data to better understand which regions are the global drivers of carbon emissions and their impact.
 
 MACHINE LEARNING PROJECTS :
